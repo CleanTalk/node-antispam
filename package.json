@@ -1,0 +1,73 @@
+{
+  "name": "@cleantalk/antispam",
+  "version": "0.1.0",
+  "description": "CleanTalk Anti-Spam SDK for Node.js and TypeScript: check form submissions, comments, sign-ups and visitors for spam without a CAPTCHA. Works with Next.js, Express, Fastify, NestJS and any server runtime with fetch.",
+  "license": "MIT",
+  "homepage": "https://cleantalk.org/anti-spam-api?utm_source=npm&utm_medium=package&utm_campaign=node-antispam",
+  "keywords": [
+    "cleantalk",
+    "anti-spam",
+    "antispam",
+    "spam",
+    "spam filter",
+    "spam protection",
+    "spam detection",
+    "form spam",
+    "contact form",
+    "captcha alternative",
+    "recaptcha alternative",
+    "akismet alternative",
+    "bot detection",
+    "bot protection",
+    "email validation",
+    "nextjs",
+    "express",
+    "typescript"
+  ],
+  "author": {
+    "name": "CleanTalk",
+    "email": "plugins@cleantalk.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CleanTalk/node-antispam.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CleanTalk/node-antispam/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean --target node18",
+    "test": "npm run build && node --test \"test/**/*.test.mjs\"",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run lint && npm run build"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  }
+}

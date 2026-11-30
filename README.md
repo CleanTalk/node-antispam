@@ -1,12 +1,12 @@
-# @cleantalk/antispam
+# cleantalk-antispam
 
 Stop form spam, fake sign-ups and bots in Node.js and TypeScript with one API call. No CAPTCHA for your visitors.
 
-[![npm version](https://img.shields.io/npm/v/@cleantalk/antispam)](https://www.npmjs.com/package/@cleantalk/antispam)
-[![npm downloads](https://img.shields.io/npm/dm/@cleantalk/antispam)](https://www.npmjs.com/package/@cleantalk/antispam)
-[![license](https://img.shields.io/npm/l/@cleantalk/antispam)](./LICENSE)
+[![npm version](https://img.shields.io/npm/v/cleantalk-antispam)](https://www.npmjs.com/package/cleantalk-antispam)
+[![npm downloads](https://img.shields.io/npm/dm/cleantalk-antispam)](https://www.npmjs.com/package/cleantalk-antispam)
+[![license](https://img.shields.io/npm/l/cleantalk-antispam)](./LICENSE)
 
-`@cleantalk/antispam` is the official server-side SDK for the [CleanTalk Anti-Spam API](https://cleantalk.org/anti-spam-api?utm_source=npm&utm_medium=readme&utm_campaign=node-antispam). It checks a contact form, comment, review, registration or visitor against the CleanTalk cloud: sender email and IP reputation, message content, behaviour data from the Bot Detector and a blocklist built from 1,000,000+ protected websites. Works in Next.js (Route Handlers and Server Actions), Express, Fastify, NestJS, Remix, SvelteKit, Nuxt and any runtime with `fetch` (Node.js 18+, Bun, Deno, edge runtimes).
+`cleantalk-antispam` is the official server-side SDK for the [CleanTalk Anti-Spam API](https://cleantalk.org/anti-spam-api?utm_source=npm&utm_medium=readme&utm_campaign=node-antispam). It checks a contact form, comment, review, registration or visitor against the CleanTalk cloud: sender email and IP reputation, message content, behaviour data from the Bot Detector and a blocklist built from 1,000,000+ protected websites. Works in Next.js (Route Handlers and Server Actions), Express, Fastify, NestJS, Remix, SvelteKit, Nuxt and any runtime with `fetch` (Node.js 18+, Bun, Deno, edge runtimes).
 
 - One call, one verdict: `isSpam`, `reason`, `codes`, `requestId`.
 - No runtime dependencies, ESM and CommonJS builds, full TypeScript types.
@@ -16,7 +16,7 @@ Stop form spam, fake sign-ups and bots in Node.js and TypeScript with one API ca
 ## Install
 
 ```bash
-npm install @cleantalk/antispam
+npm install cleantalk-antispam
 ```
 
 Get an access key at [cleantalk.org](https://cleantalk.org/register?product_name=anti-spam&platform=npm) (7-day free trial, no card) and put it in `CLEANTALK_API_KEY`.
@@ -24,7 +24,7 @@ Get an access key at [cleantalk.org](https://cleantalk.org/register?product_name
 ## Quick start
 
 ```ts
-import { CleanTalk } from "@cleantalk/antispam";
+import { CleanTalk } from "cleantalk-antispam";
 
 const cleantalk = new CleanTalk({ apiKey: process.env.CLEANTALK_API_KEY! });
 
@@ -55,7 +55,7 @@ Try it with `email: "stop_email@example.com"`: CleanTalk always marks this addre
 ```ts
 // app/api/contact/route.ts
 import { NextResponse } from "next/server";
-import { CleanTalk, getClientIp, getEventToken } from "@cleantalk/antispam";
+import { CleanTalk, getClientIp, getEventToken } from "cleantalk-antispam";
 
 const cleantalk = new CleanTalk({ apiKey: process.env.CLEANTALK_API_KEY! });
 
@@ -78,7 +78,7 @@ A Server Action version is in [examples/next-server-action.ts](./examples/next-s
 
 ```js
 import express from "express";
-import { CleanTalk, getClientIp, getEventToken } from "@cleantalk/antispam";
+import { CleanTalk, getClientIp, getEventToken } from "cleantalk-antispam";
 
 const app = express();
 app.use(express.urlencoded({ extended: true }));

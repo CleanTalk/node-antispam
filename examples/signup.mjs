@@ -1,5 +1,5 @@
 // Registration or newsletter sign-up: no message field, use checkNewUser.
-import { CleanTalk } from "@cleantalk/antispam";
+import { CleanTalk } from "cleantalk-antispam";
 
 const cleantalk = new CleanTalk({ apiKey: process.env.CLEANTALK_API_KEY });
 

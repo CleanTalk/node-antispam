@@ -1,6 +1,6 @@
 // Next.js App Router: app/api/contact/route.ts
 import { NextResponse } from "next/server";
-import { CleanTalk, getClientIp, getEventToken } from "@cleantalk/antispam";
+import { CleanTalk, getClientIp, getEventToken } from "cleantalk-antispam";
 
 const cleantalk = new CleanTalk({ apiKey: process.env.CLEANTALK_API_KEY! });
 

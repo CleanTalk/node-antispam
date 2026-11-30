@@ -1,5 +1,5 @@
 {
-  "name": "@cleantalk/antispam",
+  "name": "cleantalk-antispam",
   "version": "0.1.0",
   "description": "CleanTalk Anti-Spam SDK for Node.js and TypeScript: check form submissions, comments, sign-ups and visitors for spam without a CAPTCHA. Works with Next.js, Express, Fastify, NestJS and any server runtime with fetch.",
   "license": "MIT",

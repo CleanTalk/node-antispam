@@ -1,7 +1,7 @@
 // Next.js Server Action: app/contact/actions.ts
 "use server";
 import { headers } from "next/headers";
-import { CleanTalk, getClientIp, getEventToken } from "@cleantalk/antispam";
+import { CleanTalk, getClientIp, getEventToken } from "cleantalk-antispam";
 
 const cleantalk = new CleanTalk({ apiKey: process.env.CLEANTALK_API_KEY! });
 

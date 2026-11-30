@@ -1,4 +1,4 @@
-# Publishes @cleantalk/antispam to npm on every version tag push (or manually).
+# Publishes cleantalk-antispam to npm on every version tag push (or manually).
 # npm staged publishing: the workflow stages the version with a provenance
 # statement, then a maintainer approves it on npmjs.com (Staged Packages, 2FA).
 # Setup: repository secret NPM_TOKEN = granular access token (Read and write, stage only).

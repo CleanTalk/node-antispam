@@ -1,7 +1,7 @@
 // Express: reject spam before it reaches your handler.
-// npm install express @cleantalk/antispam
+// npm install express cleantalk-antispam
 import express from "express";
-import { CleanTalk, getClientIp, getEventToken } from "@cleantalk/antispam";
+import { CleanTalk, getClientIp, getEventToken } from "cleantalk-antispam";
 
 const app = express();
 app.use(express.urlencoded({ extended: true }));

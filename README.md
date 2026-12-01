@@ -52,6 +52,8 @@ Try it with `email: "stop_email@example.com"`: CleanTalk always marks this addre
 
 ## Next.js (App Router)
 
+Step-by-step tutorial: [How to protect a Next.js contact form from spam without a CAPTCHA](https://blog.cleantalk.org/nextjs-contact-form-spam/).
+
 ```ts
 // app/api/contact/route.ts
 import { NextResponse } from "next/server";
@@ -157,6 +159,8 @@ CleanTalk Anti-Spam is $12 per year per website with unlimited API calls. Free 7
 
 ## Links
 
+- [Tutorial: Next.js contact form without spam](https://blog.cleantalk.org/nextjs-contact-form-spam/)
+- [cleantalk-bot-detector](https://www.npmjs.com/package/cleantalk-bot-detector): front-end helpers and React hook for the Bot Detector
 - API reference: [check_message](https://cleantalk.org/help/api-check-message), [check_newuser](https://cleantalk.org/help/api-check-newuser), [check_bot](https://cleantalk.org/help/api-check-bot)
 - Other SDKs: [PHP](https://github.com/CleanTalk/php-antispam), [Python](https://github.com/CleanTalk/python-antispam), [Ruby](https://github.com/CleanTalk/ruby-antispam), [C#](https://github.com/CleanTalk/csharp-antispam)
 - Offline, cloudless alternative for simple forms: [local-antispam](https://github.com/CleanTalk/local-antispam)
